@@ -68,7 +68,7 @@ const Inbox = () => {
                 <div className="flex gap-5 items-center">
                   <div className="h-16 w-16 bg-gray-100 rounded-xl overflow-hidden shadow-sm flex-shrink-0 relative">
                     <img 
-                      src={`http://localhost:5000${conv.item.image}`}
+                      src={`https://sharespace-backend-7cny.onrender.com${conv.item.image}`}
                       className="h-full w-full object-cover"
                       onError={(e) => { e.target.src = 'https://via.placeholder.com/100'; }}
                     />

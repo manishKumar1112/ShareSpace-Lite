@@ -90,7 +90,7 @@ const Home = () => {
             >
               <div className="relative h-56 overflow-hidden bg-gray-100">
                 <img
-                  src={`http://localhost:5000${item.image}`}
+                  src={`https://sharespace-backend-7cny.onrender.com${item.image}`}
                   alt={item.title}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   onError={(e) => {

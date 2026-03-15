@@ -196,7 +196,7 @@ const ItemDetails = () => {
         <div className="md:w-1/2 p-6 bg-gray-50">
           <div className="h-[400px] rounded-2xl overflow-hidden shadow-sm bg-white">
             <img
-              src={`http://localhost:5000${item.image}`}
+              src={`https://sharespace-backend-7cny.onrender.com${item.image}`}
               alt={item.title}
               className="w-full h-full object-cover"
               onError={(e) => { e.target.src = 'https://via.placeholder.com/600?text=No+Image'; }}

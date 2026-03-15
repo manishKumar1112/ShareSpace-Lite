@@ -138,7 +138,7 @@ const Profile = () => {
                   <div className="flex items-center gap-4">
                     <div className="h-16 w-16 rounded-xl overflow-hidden bg-gray-100 flex-shrink-0">
                       <img 
-                        src={`http://localhost:5000${item.image}`} 
+                        src={`https://sharespace-backend-7cny.onrender.com${item.image}`} 
                         className={`h-full w-full object-cover ${isSold && 'opacity-60'}`} 
                         onError={(e) => { e.target.src = 'https://via.placeholder.com/100'; }} 
                       />
